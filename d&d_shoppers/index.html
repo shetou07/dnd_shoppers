@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>D&D Personal Shoppers | Shop Europe, Delivered to Uganda</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            colors: {
+              border: "hsl(var(--border))",
+              background: "hsl(var(--background))",
+              foreground: "hsl(var(--foreground))",
+              aura: {
+                black: '#000000',     // Swatch 5
+                navy: '#1C2433',      // Swatch 1 (Deep Navy/Slate)
+                slate: '#5A687C',     // Swatch 2 (Medium Slate Blue)
+                white: '#FFFFFF',     // Swatch 3
+                silver: '#D4D7DB',    // Swatch 4 (Light Grey)
+              }
+            },
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+            },
+            letterSpacing: {
+              tighter: '-0.05em',
+              tight: '-0.025em',
+            },
+            transitionTimingFunction: {
+              'out-expo': 'cubic-bezier(0.19, 1, 0.22, 1)',
+            },
+            animation: {
+              'fade-in-up': 'fadeInUp 0.8s cubic-bezier(0.19, 1, 0.22, 1) forwards',
+            },
+            keyframes: {
+              fadeInUp: {
+                '0%': { opacity: '0', transform: 'translateY(20px)' },
+                '100%': { opacity: '1', transform: 'translateY(0)' },
+              }
+            }
+          },
+        },
+      }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+      /* Custom scrollbar for webkit */
+      ::-webkit-scrollbar {
+        width: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #000000; 
+      }
+      .dark ::-webkit-scrollbar-track {
+        background: #000000; 
+      }
+      /* Light mode scrollbar track */
+      :root:not(.dark) ::-webkit-scrollbar-track {
+        background: #FFFFFF;
+      }
+
+      ::-webkit-scrollbar-thumb {
+        background: #5A687C; 
+        border-radius: 4px;
+      }
+      .dark ::-webkit-scrollbar-thumb {
+        background: #1C2433; 
+      }
+      :root:not(.dark) ::-webkit-scrollbar-thumb {
+        background: #D4D7DB; 
+      }
+      
+      ::-webkit-scrollbar-thumb:hover {
+        background: #5A687C; 
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.554.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-aura-white dark:bg-aura-black text-aura-black dark:text-aura-white antialiased selection:bg-aura-navy selection:text-aura-white dark:selection:bg-aura-white dark:selection:text-aura-black transition-colors duration-300">
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
