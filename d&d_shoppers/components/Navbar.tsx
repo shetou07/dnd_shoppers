@@ -48,12 +48,12 @@ const Navbar: React.FC = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center">
           {/* Logo */}
-          <div 
-            className="flex items-center space-x-2 group cursor-pointer" 
+          <div
+            className="flex items-center space-x-3 group cursor-pointer"
             onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
           >
-            <div className="bg-aura-black dark:bg-aura-white p-2 rounded-lg group-hover:bg-aura-navy dark:group-hover:bg-aura-silver transition-colors">
-              <ShoppingBag className="h-5 w-5 text-aura-white dark:text-aura-black" />
+            <div className="p-1.5 rounded-lg bg-transparent flex items-center justify-center overflow-hidden w-9 h-9">
+              <img src="/logo.png" alt="D&D logo" className="w-full h-full object-contain" />
             </div>
             <span className="text-xl font-bold tracking-tight text-aura-black dark:text-aura-white">
               D&D <span className="text-aura-slate">Shoppers</span>

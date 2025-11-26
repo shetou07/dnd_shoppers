@@ -11,8 +11,8 @@ const Footer: React.FC = () => {
           {/* Brand Column */}
           <div className="space-y-6">
             <div className="flex items-center space-x-2">
-              <div className="bg-aura-black dark:bg-aura-white p-1.5 rounded-lg">
-                <ShoppingBag className="h-4 w-4 text-aura-white dark:text-aura-black" />
+              <div className="p-1 rounded-lg bg-transparent w-8 h-8 flex items-center justify-center overflow-hidden">
+                <img src="/logo.png" alt="D&D logo" className="w-full h-full object-contain" />
               </div>
               <span className="text-lg font-bold text-aura-black dark:text-aura-white tracking-tight">
                 D&D <span className="text-aura-slate">Shoppers</span>
