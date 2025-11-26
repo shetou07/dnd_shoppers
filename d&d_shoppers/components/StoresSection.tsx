@@ -9,7 +9,7 @@ const StoreCard: React.FC<{ store: Store }> = ({ store }) => (
     href={store.url}
     target="_blank"
     rel="noopener noreferrer"
-    className="group relative flex flex-col items-center justify-center p-8 bg-white dark:bg-aura-navy rounded-2xl border border-aura-silver dark:border-aura-slate/20 hover:border-aura-navy/20 dark:hover:border-aura-white/30 transition-all duration-500 hover:transform hover:-translate-y-2 shadow-lg hover:shadow-xl dark:shadow-none dark:hover:shadow-aura-white/5 overflow-hidden h-full"
+    className="group relative flex flex-col items-center justify-center p-8 bg-aura-white dark:bg-aura-navy rounded-2xl border border-aura-silver dark:border-aura-slate/20 hover:border-aura-navy/20 dark:hover:border-aura-white/30 transition-all duration-500 hover:transform hover:-translate-y-2 shadow-lg hover:shadow-xl dark:shadow-none dark:hover:shadow-aura-white/5 overflow-hidden h-full"
   >
     {/* Background Gradient on Hover */}
     <div className={`absolute inset-0 opacity-0 group-hover:opacity-5 bg-aura-black dark:bg-aura-white transition-opacity duration-500`} />
@@ -32,7 +32,7 @@ const CompactStoreCard: React.FC<{ store: Store }> = ({ store }) => (
     href={store.url}
     target="_blank"
     rel="noopener noreferrer"
-    className="group flex items-center space-x-3 p-3 rounded-lg hover:bg-white/50 dark:hover:bg-aura-navy transition-colors duration-300 border border-transparent hover:border-aura-silver dark:hover:border-aura-slate/30"
+    className="group flex items-center space-x-3 p-3 rounded-lg hover:bg-aura-white/50 dark:hover:bg-aura-navy transition-colors duration-300 border border-transparent hover:border-aura-silver dark:hover:border-aura-slate/30"
   >
     <div className={`w-8 h-8 rounded-full flex items-center justify-center text-xs font-bold text-aura-white dark:text-aura-black bg-aura-navy dark:bg-aura-silver group-hover:bg-aura-black dark:group-hover:bg-aura-white transition-colors duration-300`}>
       {store.name.charAt(0)}

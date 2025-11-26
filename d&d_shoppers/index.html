@@ -15,11 +15,17 @@
               background: "hsl(var(--background))",
               foreground: "hsl(var(--foreground))",
               aura: {
-                black: '#000000',     // Swatch 5
-                navy: '#1C2433',      // Swatch 1 (Deep Navy/Slate)
-                slate: '#5A687C',     // Swatch 2 (Medium Slate Blue)
-                white: '#FFFFFF',     // Swatch 3
-                silver: '#D4D7DB',    // Swatch 4 (Light Grey)
+                // Original/legacy names preserved where used across the app
+                black: '#292828',     // mapped to CHARCOAL
+                navy: '#171F32',      // mapped to DEEP_NAVY
+                slate: '#6D4825',     // mapped to BROWN
+                amber: '#D4760A',     // new accent color (AMBER)
+                white: '#FFFFFF',     // keep white available for light mode
+                silver: '#D4D7DB',    // keep light grey for subtle UI elements
+                // convenience aliases (optional)
+                charcoal: '#292828',
+                brown: '#6D4825',
+                deepnavy: '#171F32',
               }
             },
             fontFamily: {
@@ -52,29 +58,29 @@
         width: 8px;
       }
       ::-webkit-scrollbar-track {
-        background: #000000; 
+        background: #171F32; /* deep navy track by default */
       }
       .dark ::-webkit-scrollbar-track {
-        background: #000000; 
+        background: #171F32; /* deep navy */
       }
       /* Light mode scrollbar track */
       :root:not(.dark) ::-webkit-scrollbar-track {
-        background: #FFFFFF;
+        background: #292828; /* charcoal */
       }
 
       ::-webkit-scrollbar-thumb {
-        background: #5A687C; 
+        background: #6D4825; /* brown */
         border-radius: 4px;
       }
       .dark ::-webkit-scrollbar-thumb {
-        background: #1C2433; 
+        background: #171F32; /* deep navy */
       }
       :root:not(.dark) ::-webkit-scrollbar-thumb {
-        background: #D4D7DB; 
+        background: #D4760A; /* amber accent in light mode */
       }
       
       ::-webkit-scrollbar-thumb:hover {
-        background: #5A687C; 
+        background: #6D4825; /* brown hover */
       }
     </style>
   <script type="importmap">

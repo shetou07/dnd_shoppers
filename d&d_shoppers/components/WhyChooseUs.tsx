@@ -37,9 +37,9 @@ const WhyChooseUs: React.FC = () => {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {features.map((feature, index) => (
             <FadeIn key={index} delay={index * 150} className="h-full">
-              <div
-                className="group p-8 rounded-3xl bg-white dark:bg-aura-navy border border-aura-silver dark:border-aura-slate/20 hover:border-aura-navy/20 dark:hover:border-aura-slate transition-all duration-500 hover:shadow-2xl h-full flex flex-col shadow-lg dark:shadow-none"
-              >
+                <div
+                  className="group p-8 rounded-3xl bg-aura-white dark:bg-aura-navy border border-aura-silver dark:border-aura-slate/20 hover:border-aura-navy/20 dark:hover:border-aura-slate transition-all duration-500 hover:shadow-2xl h-full flex flex-col shadow-lg dark:shadow-none"
+                >
                 <div className="w-14 h-14 rounded-xl bg-aura-black dark:bg-aura-white flex items-center justify-center mb-8 group-hover:scale-110 transition-transform duration-500">
                   <feature.icon className="w-6 h-6 text-aura-white dark:text-aura-black" />
                 </div>

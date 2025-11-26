@@ -62,7 +62,7 @@ const RequestForm: React.FC = () => {
         </div>
 
         <FadeIn delay={200} direction="up">
-          <div className="bg-white dark:bg-aura-navy rounded-3xl border border-aura-silver dark:border-aura-slate/20 shadow-2xl overflow-hidden backdrop-blur-sm transition-colors duration-500">
+          <div className="bg-aura-white dark:bg-aura-navy rounded-3xl border border-aura-silver dark:border-aura-slate/20 shadow-2xl overflow-hidden backdrop-blur-sm transition-colors duration-500">
             {/* Tabs */}
             <div className="grid grid-cols-2 border-b border-aura-silver dark:border-aura-slate/20">
               <button
@@ -106,7 +106,7 @@ const RequestForm: React.FC = () => {
                           placeholder="https://www.zara.com/product/..."
                           value={formData.productLink}
                           onChange={handleInputChange}
-                          className="w-full bg-gray-50 dark:bg-aura-black border border-aura-silver dark:border-aura-slate/30 rounded-xl px-4 py-4 text-aura-black dark:text-aura-white placeholder-aura-slate/50 focus:outline-none focus:border-aura-navy dark:focus:border-aura-white focus:ring-1 focus:ring-aura-navy dark:focus:ring-aura-white transition-all duration-300 font-medium"
+                          className="w-full bg-aura-white dark:bg-aura-black border border-aura-silver dark:border-aura-slate/30 rounded-xl px-4 py-4 text-aura-black dark:text-aura-white placeholder-aura-slate/50 focus:outline-none focus:border-aura-navy dark:focus:border-aura-white focus:ring-1 focus:ring-aura-navy dark:focus:ring-aura-white transition-all duration-300 font-medium"
                         />
                       </div>
                     )}
@@ -123,7 +123,7 @@ const RequestForm: React.FC = () => {
                           placeholder="E.g., Black leather jacket from Zara, size M, men's collection..."
                           value={formData.description}
                           onChange={handleInputChange}
-                          className="w-full bg-gray-50 dark:bg-aura-black border border-aura-silver dark:border-aura-slate/30 rounded-xl px-4 py-4 text-aura-black dark:text-aura-white placeholder-aura-slate/50 focus:outline-none focus:border-aura-navy dark:focus:border-aura-white focus:ring-1 focus:ring-aura-navy dark:focus:ring-aura-white transition-all duration-300 font-medium resize-none"
+                          className="w-full bg-aura-white dark:bg-aura-black border border-aura-silver dark:border-aura-slate/30 rounded-xl px-4 py-4 text-aura-black dark:text-aura-white placeholder-aura-slate/50 focus:outline-none focus:border-aura-navy dark:focus:border-aura-white focus:ring-1 focus:ring-aura-navy dark:focus:ring-aura-white transition-all duration-300 font-medium resize-none"
                         />
                       </div>
                     )}
@@ -142,7 +142,7 @@ const RequestForm: React.FC = () => {
                         required
                         value={formData.name}
                         onChange={handleInputChange}
-                        className="w-full bg-gray-50 dark:bg-aura-black border border-aura-silver dark:border-aura-slate/30 rounded-xl px-4 py-4 text-aura-black dark:text-aura-white focus:outline-none focus:border-aura-navy dark:focus:border-aura-white focus:ring-1 focus:ring-aura-navy dark:focus:ring-aura-white transition-all duration-300 font-medium"
+                        className="w-full bg-aura-white dark:bg-aura-black border border-aura-silver dark:border-aura-slate/30 rounded-xl px-4 py-4 text-aura-black dark:text-aura-white focus:outline-none focus:border-aura-navy dark:focus:border-aura-white focus:ring-1 focus:ring-aura-navy dark:focus:ring-aura-white transition-all duration-300 font-medium"
                       />
                     </div>
                     <div>
@@ -205,7 +205,7 @@ const RequestForm: React.FC = () => {
                     href={CONTACT_INFO.fullWhatsappLink}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="px-6 py-2.5 rounded-lg bg-gray-50 hover:bg-gray-100 dark:bg-aura-black dark:hover:bg-aura-navy text-aura-navy dark:text-aura-silver border border-aura-silver dark:border-aura-slate/30 transition-colors duration-300 font-medium text-sm flex items-center hover:border-aura-black dark:hover:border-aura-white"
+                    className="px-6 py-2.5 rounded-lg bg-aura-white hover:bg-aura-silver dark:bg-aura-black dark:hover:bg-aura-navy text-aura-navy dark:text-aura-silver border border-aura-silver dark:border-aura-slate/30 transition-colors duration-300 font-medium text-sm flex items-center hover:border-aura-black dark:hover:border-aura-white"
                   >
                     WhatsApp
                   </a>

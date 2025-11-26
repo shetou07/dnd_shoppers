@@ -55,7 +55,7 @@ const HowItWorks: React.FC = () => {
               )}
 
               <FadeIn delay={index * 150} direction="up" className="h-full">
-                <div className="flex flex-col items-center text-center p-6 rounded-2xl bg-white dark:bg-aura-navy border border-aura-silver dark:border-aura-slate/20 hover:border-aura-navy/30 dark:hover:border-aura-slate transition-all duration-500 hover:transform hover:-translate-y-2 h-full shadow-lg hover:shadow-xl dark:shadow-none">
+                <div className="flex flex-col items-center text-center p-6 rounded-2xl bg-aura-white dark:bg-aura-navy border border-aura-silver dark:border-aura-slate/20 hover:border-aura-navy/30 dark:hover:border-aura-slate transition-all duration-500 hover:transform hover:-translate-y-2 h-full shadow-lg hover:shadow-xl dark:shadow-none">
                   <div className="w-16 h-16 rounded-2xl bg-aura-silver/20 dark:bg-aura-black border border-aura-silver dark:border-aura-slate/30 flex items-center justify-center mb-8 shadow-inner group-hover:bg-aura-black dark:group-hover:bg-aura-white transition-colors duration-500">
                     <step.icon className="w-6 h-6 text-aura-navy dark:text-aura-white group-hover:text-aura-white dark:group-hover:text-aura-black transition-colors duration-500" />
                   </div>
