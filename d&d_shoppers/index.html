@@ -16,14 +16,16 @@
               background: "hsl(var(--background))",
               foreground: "hsl(var(--foreground))",
               aura: {
-                // Original/legacy names preserved where used across the app
-                black: '#292828',     // mapped to CHARCOAL
-                navy: '#171F32',      // mapped to DEEP_NAVY
-                slate: '#6D4825',     // mapped to BROWN
-                amber: '#D4760A',     // new accent color (AMBER)
-                white: '#FFFFFF',     // keep white available for light mode
-                silver: '#D4D7DB',    // keep light grey for subtle UI elements
-                // convenience aliases (optional)
+                // Dominant project palette (mapped from provided hex colors)
+                black: '#292828',     // CHARCOAL — primary dark
+                navy: '#171F32',      // DEEP_NAVY — deep background / accents
+                slate: '#6D4825',     // BROWN — secondary warm tone
+                amber: '#D4760A',     // AMBER — primary accent
+                // Keep white available for light-mode surfaces
+                white: '#FFFFFF',
+                // Use AMBER for subtle highlights and borders to emphasize the palette
+                silver: '#D4760A',
+                // convenience aliases
                 charcoal: '#292828',
                 brown: '#6D4825',
                 deepnavy: '#171F32',
